@@ -1,0 +1,15 @@
+{
+  "name": "log-tagger",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "gen": "bun run gen-tag.ts",
+    "inject": "bun run inject-tags.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.4.0"
+  }
+}
